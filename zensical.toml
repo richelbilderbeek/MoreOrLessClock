@@ -4,6 +4,11 @@ site_url = "https://richelbilderbeek.github.io/MoreOrLessClock/"
 repo_url = "https://github.com/richelbilderbeek/MoreOrLessClock"
 edit_uri = "blob/master/docs/"
 
+# Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_javascript = [
+  "javascripts/goatcounter.js",
+]
+
 
 [project.theme]
 # https://zensical.org/docs/setup/basics/?h=theme#theme-variant
